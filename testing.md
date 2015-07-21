@@ -1,6 +1,10 @@
 {|
-|-table row
-!header cell
-|-Second row
-!data cell
+|Orange
+|Apple
+|-
+|Bread
+|Pie
+|-
+|Butter
+|Ice cream 
 |}
